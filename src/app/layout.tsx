@@ -5,6 +5,13 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "YouTube Transcript Generator: free, no ads",
   description: "Paste a YouTube link and get the full transcript. Copy it or download .txt, .srt, .vtt or .json.",
+  icons: {
+    icon: [
+      { url: "/favicon.svg", type: "image/svg+xml" },
+      { url: "/favicon-32.png", type: "image/png", sizes: "32x32" },
+    ],
+    apple: [{ url: "/apple-touch-icon.png", sizes: "180x180" }],
+  },
 };
 
 export const viewport: Viewport = { themeColor: "#1d4ed8", width: "device-width", initialScale: 1 };
